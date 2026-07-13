@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.sf2
+*.wav
+*.mid
+.atl/
